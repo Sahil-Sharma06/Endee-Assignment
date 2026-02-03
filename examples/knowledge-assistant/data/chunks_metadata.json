@@ -1,0 +1,631 @@
+{
+  "artificial_intelligence_chunk_0": {
+    "id": "artificial_intelligence_chunk_0",
+    "content": "# Introduction to Artificial Intelligence\n\nArtificial Intelligence (AI) represents one of the most transformative technologies of our time. It refers to the development of computer systems that can perform tasks typically requiring human intelligence.\n\n## What is Artificial Intelligence? AI is the science and engineering of making intelligent machines, especially intelligent computer programs.",
+    "doc_id": "artificial_intelligence",
+    "doc_title": "Introduction to Artificial Intelligence",
+    "chunk_index": 0,
+    "start_char": 0,
+    "end_char": 397,
+    "metadata": {
+      "source": "C:\\Users\\Sahil\\Desktop\\EndeeAssignment\\examples\\knowledge-assistant\\data\\knowledge_base\\artificial_intelligence.md",
+      "doc_metadata": {
+        "extension": ".md",
+        "loaded_at": "2026-02-04T00:55:16.901399"
+      },
+      "chunk_strategy": "sentence"
+    }
+  },
+  "artificial_intelligence_chunk_1": {
+    "id": "artificial_intelligence_chunk_1",
+    "content": "achines, especially intelligent computer programs. It involves creating systems that can:\n\n- **Learn** from experience and data\n- **Reason** through problems logically\n- **Understand** natural language\n- **Perceive** and interpret visual information\n- **Make decisions** based on available information\n\n## Brief History of AI\n\nThe field of AI was officially founded at the Dartmouth Conference in 1956.",
+    "doc_id": "artificial_intelligence",
+    "doc_title": "Introduction to Artificial Intelligence",
+    "chunk_index": 1,
+    "start_char": 347,
+    "end_char": 749,
+    "metadata": {
+      "source": "C:\\Users\\Sahil\\Desktop\\EndeeAssignment\\examples\\knowledge-assistant\\data\\knowledge_base\\artificial_intelligence.md",
+      "doc_metadata": {
+        "extension": ".md",
+        "loaded_at": "2026-02-04T00:55:16.901399"
+      },
+      "chunk_strategy": "sentence"
+    }
+  },
+  "artificial_intelligence_chunk_2": {
+    "id": "artificial_intelligence_chunk_2",
+    "content": "ially founded at the Dartmouth Conference in 1956. Key milestones include:\n\n- **1950**: Alan Turing proposes the Turing Test\n- **1956**: Dartmouth Conference coins the term \"Artificial Intelligence\"\n- **1966**: ELIZA, the first chatbot, is created\n- **1997**: IBM's Deep Blue defeats chess champion Garry Kasparov\n- **2011**: IBM Watson wins Jeopardy!\n- **2016**: AlphaGo defeats world Go champion Lee Sedol\n- **2022**: ChatGPT launches, bringing AI to mainstream users\n\n## Types of Artificial Intelligence\n\n### Narrow AI (Weak AI)\nSystems designed for specific tasks.",
+    "doc_id": "artificial_intelligence",
+    "doc_title": "Introduction to Artificial Intelligence",
+    "chunk_index": 2,
+    "start_char": 699,
+    "end_char": 1267,
+    "metadata": {
+      "source": "C:\\Users\\Sahil\\Desktop\\EndeeAssignment\\examples\\knowledge-assistant\\data\\knowledge_base\\artificial_intelligence.md",
+      "doc_metadata": {
+        "extension": ".md",
+        "loaded_at": "2026-02-04T00:55:16.901399"
+      },
+      "chunk_strategy": "sentence"
+    }
+  },
+  "artificial_intelligence_chunk_3": {
+    "id": "artificial_intelligence_chunk_3",
+    "content": "AI (Weak AI)\nSystems designed for specific tasks. All current AI falls into this category:\n- Voice assistants (Siri, Alexa)\n- Recommendation systems (Netflix, Spotify)\n- Image recognition\n- Language translation\n\n### General AI (Strong AI)\nHypothetical AI with human-like general intelligence across all domains. This has not yet been achieved.\n\n### Superintelligent AI\nTheoretical AI surpassing human intelligence in all areas.",
+    "doc_id": "artificial_intelligence",
+    "doc_title": "Introduction to Artificial Intelligence",
+    "chunk_index": 3,
+    "start_char": 1217,
+    "end_char": 1645,
+    "metadata": {
+      "source": "C:\\Users\\Sahil\\Desktop\\EndeeAssignment\\examples\\knowledge-assistant\\data\\knowledge_base\\artificial_intelligence.md",
+      "doc_metadata": {
+        "extension": ".md",
+        "loaded_at": "2026-02-04T00:55:16.901399"
+      },
+      "chunk_strategy": "sentence"
+    }
+  },
+  "artificial_intelligence_chunk_4": {
+    "id": "artificial_intelligence_chunk_4",
+    "content": "cal AI surpassing human intelligence in all areas. This remains speculative.\n\n## Core AI Technologies\n\n1. **Machine Learning**: Systems that learn from data\n2. **Deep Learning**: Neural networks with multiple layers\n3. **Natural Language Processing**: Understanding human language\n4. **Computer Vision**: Interpreting visual information\n5. **Robotics**: Physical systems with AI capabilities\n6. **Expert Systems**: Rule-based decision systems\n\n## AI Applications Today\n\nAI is transforming virtually every industry:\n\n### Healthcare\n- Disease diagnosis from medical images\n- Drug discovery and development\n- Personalized treatment recommendations\n- Predicting patient outcomes\n\n### Finance\n- Fraud detection\n- Algorithmic trading\n- Credit scoring\n- Risk assessment\n\n### Transportation\n- Self-driving vehicles\n- Traffic optimization\n- Route planning\n- Predictive maintenance\n\n### Education\n- Personalized learning paths\n- Automated grading\n- Intelligent tutoring systems\n- Content recommendation\n\n## Ethical Considerations\n\nAs AI becomes more powerful, ethical concerns grow:\n\n- **Bias**: AI systems can perpetuate societal biases\n- **Privacy**: Data collection and surveillance concerns\n- **Jobs**: Automation and employment displacement\n- **Accountability**: Who is responsible for AI decisions?\n- **Transparency**: Understanding how AI makes decisions\n\n## The Future of AI\n\nAI continues to advance rapidly.",
+    "doc_id": "artificial_intelligence",
+    "doc_title": "Introduction to Artificial Intelligence",
+    "chunk_index": 4,
+    "start_char": 1595,
+    "end_char": 3001,
+    "metadata": {
+      "source": "C:\\Users\\Sahil\\Desktop\\EndeeAssignment\\examples\\knowledge-assistant\\data\\knowledge_base\\artificial_intelligence.md",
+      "doc_metadata": {
+        "extension": ".md",
+        "loaded_at": "2026-02-04T00:55:16.901399"
+      },
+      "chunk_strategy": "sentence"
+    }
+  },
+  "artificial_intelligence_chunk_5": {
+    "id": "artificial_intelligence_chunk_5",
+    "content": "The Future of AI\n\nAI continues to advance rapidly. Emerging trends include:\n\n- More capable language models\n- Multimodal AI (text, image, audio, video)\n- AI agents that can take actions\n- Edge AI running on devices\n- Responsible AI development practices\n\nThe responsible development of AI requires collaboration between technologists, policymakers, ethicists, and society at large.",
+    "doc_id": "artificial_intelligence",
+    "doc_title": "Introduction to Artificial Intelligence",
+    "chunk_index": 5,
+    "start_char": 2951,
+    "end_char": 3332,
+    "metadata": {
+      "source": "C:\\Users\\Sahil\\Desktop\\EndeeAssignment\\examples\\knowledge-assistant\\data\\knowledge_base\\artificial_intelligence.md",
+      "doc_metadata": {
+        "extension": ".md",
+        "loaded_at": "2026-02-04T00:55:16.901399"
+      },
+      "chunk_strategy": "sentence"
+    }
+  },
+  "deep_learning_chunk_0": {
+    "id": "deep_learning_chunk_0",
+    "content": "# Deep Learning and Neural Networks\n\nDeep learning is a subset of machine learning that uses artificial neural networks with multiple layers to model complex patterns in data. It has revolutionized AI, achieving state-of-the-art results in computer vision, natural language processing, and many other domains.\n\n## What is Deep Learning? Deep learning uses \"deep\" neural networks\u2014networks with many layers\u2014to learn hierarchical representations of data.",
+    "doc_id": "deep_learning",
+    "doc_title": "Deep Learning and Neural Networks",
+    "chunk_index": 0,
+    "start_char": 0,
+    "end_char": 452,
+    "metadata": {
+      "source": "C:\\Users\\Sahil\\Desktop\\EndeeAssignment\\examples\\knowledge-assistant\\data\\knowledge_base\\deep_learning.md",
+      "doc_metadata": {
+        "extension": ".md",
+        "loaded_at": "2026-02-04T00:55:16.902457"
+      },
+      "chunk_strategy": "sentence"
+    }
+  },
+  "deep_learning_chunk_1": {
+    "id": "deep_learning_chunk_1",
+    "content": "ers\u2014to learn hierarchical representations of data. Each layer learns increasingly abstract features:\n\n- Early layers: Simple patterns (edges, textures)\n- Middle layers: Combinations (shapes, parts)\n- Later layers: High-level concepts (objects, meanings)\n\n## Neural Network Basics\n\n### The Artificial Neuron\n\nInspired by biological neurons, artificial neurons:\n1. Receive inputs (x\u2081, x\u2082, ..., x\u2099)\n2. Multiply by weights (w\u2081, w\u2082, ..., w\u2099)\n3. Sum the weighted inputs\n4. Apply an activation function\n5.",
+    "doc_id": "deep_learning",
+    "doc_title": "Deep Learning and Neural Networks",
+    "chunk_index": 1,
+    "start_char": 402,
+    "end_char": 900,
+    "metadata": {
+      "source": "C:\\Users\\Sahil\\Desktop\\EndeeAssignment\\examples\\knowledge-assistant\\data\\knowledge_base\\deep_learning.md",
+      "doc_metadata": {
+        "extension": ".md",
+        "loaded_at": "2026-02-04T00:55:16.902457"
+      },
+      "chunk_strategy": "sentence"
+    }
+  },
+  "deep_learning_chunk_2": {
+    "id": "deep_learning_chunk_2",
+    "content": "weighted inputs\n4. Apply an activation function\n5. Produce an output\n\n### Network Architecture\n\n- **Input Layer**: Receives raw data\n- **Hidden Layers**: Process information (the \"deep\" part)\n- **Output Layer**: Produces final prediction\n- **Weights**: Learnable parameters connecting neurons\n- **Biases**: Additional learnable parameters\n\n### Activation Functions\n\nNon-linear functions that enable learning complex patterns:\n- **ReLU (Rectified Linear Unit)**: max(0, x) - most common\n- **Sigmoid**: Maps to (0, 1) - good for probabilities\n- **Tanh**: Maps to (-1, 1) - zero-centered\n- **Softmax**: Converts to probability distribution\n\n## How Neural Networks Learn\n\n### Forward Propagation\nData flows from input to output through the network.\n\n### Loss Function\nMeasures how wrong the predictions are:\n- Cross-entropy for classification\n- Mean squared error for regression\n\n### Backpropagation\nThe algorithm that computes gradients:\n1.",
+    "doc_id": "deep_learning",
+    "doc_title": "Deep Learning and Neural Networks",
+    "chunk_index": 2,
+    "start_char": 850,
+    "end_char": 1787,
+    "metadata": {
+      "source": "C:\\Users\\Sahil\\Desktop\\EndeeAssignment\\examples\\knowledge-assistant\\data\\knowledge_base\\deep_learning.md",
+      "doc_metadata": {
+        "extension": ".md",
+        "loaded_at": "2026-02-04T00:55:16.902457"
+      },
+      "chunk_strategy": "sentence"
+    }
+  },
+  "deep_learning_chunk_3": {
+    "id": "deep_learning_chunk_3",
+    "content": "pagation\nThe algorithm that computes gradients:\n1. Calculate loss at the output\n2. Propagate error backwards through layers\n3.",
+    "doc_id": "deep_learning",
+    "doc_title": "Deep Learning and Neural Networks",
+    "chunk_index": 3,
+    "start_char": 1737,
+    "end_char": 1863,
+    "metadata": {
+      "source": "C:\\Users\\Sahil\\Desktop\\EndeeAssignment\\examples\\knowledge-assistant\\data\\knowledge_base\\deep_learning.md",
+      "doc_metadata": {
+        "extension": ".md",
+        "loaded_at": "2026-02-04T00:55:16.902457"
+      },
+      "chunk_strategy": "sentence"
+    }
+  },
+  "deep_learning_chunk_4": {
+    "id": "deep_learning_chunk_4",
+    "content": "put\n2. Propagate error backwards through layers\n3. Compute gradient for each weight\n\n### Gradient Descent\nUpdate weights to minimize loss:\n- **Batch Gradient Descent**: Use all data\n- **Stochastic Gradient Descent (SGD)**: One sample at a time\n- **Mini-batch SGD**: Use small batches (most common)\n\n### Optimizers\nAdvanced optimization algorithms:\n- **Adam**: Adaptive learning rates (most popular)\n- **RMSprop**: Root mean square propagation\n- **AdaGrad**: Adaptive gradient\n\n## Types of Neural Networks\n\n### Feedforward Neural Networks (FNN)\n- Simplest architecture\n- Data flows in one direction\n- Used for tabular data, simple classification\n\n### Convolutional Neural Networks (CNN)\nSpecialized for grid-like data (images):\n- **Convolutional layers**: Detect local patterns\n- **Pooling layers**: Reduce spatial dimensions\n- **Applications**: Image classification, object detection, facial recognition\n\n### Recurrent Neural Networks (RNN)\nDesigned for sequential data:\n- Have memory of previous inputs\n- Process sequences of variable length\n- **Applications**: Time series, text, speech\n\n### Long Short-Term Memory (LSTM)\nAdvanced RNN architecture:\n- Solves vanishing gradient problem\n- Can learn long-term dependencies\n- **Applications**: Language modeling, machine translation\n\n### Transformers\nModern architecture that revolutionized NLP:\n- Use attention mechanisms\n- Process sequences in parallel\n- **Applications**: GPT, BERT, ChatGPT, language understanding\n\n### Generative Adversarial Networks (GAN)\nTwo networks in competition:\n- **Generator**: Creates fake data\n- **Discriminator**: Distinguishes real from fake\n- **Applications**: Image generation, style transfer\n\n## Training Deep Learning Models\n\n### Key Considerations\n\n1. **Data**: Need large amounts of labeled data\n2. **Compute**: GPUs/TPUs for faster training\n3. **Architecture**: Choosing the right network design\n4. **Hyperparameters**: Learning rate, batch size, layers\n\n### Regularization Techniques\n\nPrevent overfitting:\n- **Dropout**: Randomly disable neurons during training\n- **L1/L2 Regularization**: Penalize large weights\n- **Data Augmentation**: Create variations of training data\n- **Early Stopping**: Stop when validation loss increases\n- **Batch Normalization**: Normalize layer inputs\n\n### Transfer Learning\n\nUse pre-trained models:\n1.",
+    "doc_id": "deep_learning",
+    "doc_title": "Deep Learning and Neural Networks",
+    "chunk_index": 4,
+    "start_char": 1813,
+    "end_char": 4133,
+    "metadata": {
+      "source": "C:\\Users\\Sahil\\Desktop\\EndeeAssignment\\examples\\knowledge-assistant\\data\\knowledge_base\\deep_learning.md",
+      "doc_metadata": {
+        "extension": ".md",
+        "loaded_at": "2026-02-04T00:55:16.902457"
+      },
+      "chunk_strategy": "sentence"
+    }
+  },
+  "deep_learning_chunk_5": {
+    "id": "deep_learning_chunk_5",
+    "content": "### Transfer Learning\n\nUse pre-trained models:\n1. Start with model trained on large dataset\n2. Fine-tune on your specific task\n3. Requires less data and compute\n4.",
+    "doc_id": "deep_learning",
+    "doc_title": "Deep Learning and Neural Networks",
+    "chunk_index": 5,
+    "start_char": 4083,
+    "end_char": 4247,
+    "metadata": {
+      "source": "C:\\Users\\Sahil\\Desktop\\EndeeAssignment\\examples\\knowledge-assistant\\data\\knowledge_base\\deep_learning.md",
+      "doc_metadata": {
+        "extension": ".md",
+        "loaded_at": "2026-02-04T00:55:16.902457"
+      },
+      "chunk_strategy": "sentence"
+    }
+  },
+  "deep_learning_chunk_6": {
+    "id": "deep_learning_chunk_6",
+    "content": "specific task\n3. Requires less data and compute\n4. Often achieves better results\n\n## Deep Learning Frameworks\n\n- **PyTorch**: Flexible, Pythonic, popular in research\n- **TensorFlow**: Production-ready, scalable\n- **Keras**: High-level API, easy to use\n- **JAX**: High-performance numerical computing\n- **Hugging Face**: Pre-trained models and datasets\n\n## Applications of Deep Learning\n\n### Computer Vision\n- Image classification\n- Object detection\n- Semantic segmentation\n- Face recognition\n- Medical image analysis\n\n### Natural Language Processing\n- Machine translation\n- Sentiment analysis\n- Question answering\n- Text generation\n- Chatbots\n\n### Speech and Audio\n- Speech recognition\n- Text-to-speech\n- Music generation\n- Audio classification\n\n### Other Domains\n- Drug discovery\n- Game playing\n- Autonomous vehicles\n- Recommendation systems\n\n## Challenges\n\n1. **Data Requirements**: Need lots of labeled data\n2. **Computational Cost**: Expensive to train large models\n3. **Interpretability**: \"Black box\" nature\n4. **Adversarial Attacks**: Fooling models with crafted inputs\n5. **Energy Consumption**: Environmental concerns",
+    "doc_id": "deep_learning",
+    "doc_title": "Deep Learning and Neural Networks",
+    "chunk_index": 6,
+    "start_char": 4197,
+    "end_char": 5323,
+    "metadata": {
+      "source": "C:\\Users\\Sahil\\Desktop\\EndeeAssignment\\examples\\knowledge-assistant\\data\\knowledge_base\\deep_learning.md",
+      "doc_metadata": {
+        "extension": ".md",
+        "loaded_at": "2026-02-04T00:55:16.902457"
+      },
+      "chunk_strategy": "sentence"
+    }
+  },
+  "large_language_models_chunk_0": {
+    "id": "large_language_models_chunk_0",
+    "content": "# Large Language Models (LLMs)\n\nLarge Language Models are AI systems trained on vast amounts of text data to understand and generate human language. They represent one of the most significant advances in artificial intelligence.\n\n## What are Large Language Models? LLMs are neural networks, typically based on the Transformer architecture, trained on massive text datasets.",
+    "doc_id": "large_language_models",
+    "doc_title": "Large Language Models (LLMs)",
+    "chunk_index": 0,
+    "start_char": 0,
+    "end_char": 374,
+    "metadata": {
+      "source": "C:\\Users\\Sahil\\Desktop\\EndeeAssignment\\examples\\knowledge-assistant\\data\\knowledge_base\\large_language_models.md",
+      "doc_metadata": {
+        "extension": ".md",
+        "loaded_at": "2026-02-04T00:55:16.903323"
+      },
+      "chunk_strategy": "sentence"
+    }
+  },
+  "large_language_models_chunk_1": {
+    "id": "large_language_models_chunk_1",
+    "content": "er architecture, trained on massive text datasets. They learn to:\n\n- Predict the next word in a sequence\n- Understand context and meaning\n- Generate coherent, relevant text\n- Perform various language tasks\n\n## Key Characteristics\n\n### Scale\n- **Parameters**: Billions of learnable weights (GPT-4 estimated at 1.7 trillion)\n- **Training Data**: Trillions of tokens from books, websites, code\n- **Compute**: Thousands of GPUs, millions of dollars\n\n### Emergent Capabilities\nAs models scale, new capabilities emerge:\n- In-context learning (learning from examples in the prompt)\n- Chain-of-thought reasoning\n- Code generation\n- Creative writing\n- Task generalization\n\n## How LLMs Work\n\n### Training Process\n\n1. **Pre-training**: Learn language patterns from massive text corpus\n - Predict next token (autoregressive)\n - Or predict masked tokens (masked language modeling)\n\n2. **Fine-tuning**: Adapt for specific tasks or behaviors\n - Supervised fine-tuning on curated datasets\n - RLHF (Reinforcement Learning from Human Feedback)\n\n### Tokenization\nText is broken into tokens:\n- Words, subwords, or characters\n- Vocabulary of 30,000-100,000 tokens\n- Each token maps to a number\n\n### The Transformer Architecture\n- **Self-Attention**: Weighs importance of different parts\n- **Feed-Forward Layers**: Process information\n- **Layer Normalization**: Stabilize training\n- **Positional Encoding**: Track word positions\n\n## Major Language Models\n\n### GPT Series (OpenAI)\n- **GPT-3** (2020): 175 billion parameters\n- **GPT-3.5**: Powers original ChatGPT\n- **GPT-4** (2023): Multimodal, more capable\n- **GPT-4o**: Optimized for speed and cost\n\n### Open Source Models\n- **LLaMA** (Meta): Efficient, research-focused\n- **Mistral**: High performance, smaller size\n- **Mixtral**: Mixture of experts architecture\n- **Falcon**: Trained on curated data\n- **Gemma** (Google): Lightweight, capable\n\n### Other Notable Models\n- **Claude** (Anthropic): Focus on safety and helpfulness\n- **Gemini** (Google): Multimodal from the ground up\n- **PaLM/Bard** (Google): Earlier Google models\n\n## Capabilities of LLMs\n\n### Language Understanding\n- Sentiment analysis\n- Named entity recognition\n- Text classification\n- Question answering\n\n### Language Generation\n- Creative writing\n- Summarization\n- Translation\n- Dialogue/conversation\n\n### Reasoning\n- Mathematical problem solving\n- Logical deduction\n- Common sense reasoning\n- Planning\n\n### Code\n- Code generation\n- Code explanation\n- Bug fixing\n- Documentation\n\n## Prompting Techniques\n\n### Zero-shot Prompting\nAsk directly without examples:\n\"Translate to French: Hello, how are you?\"\n\n### Few-shot Prompting\nProvide examples first:\n\"English: Hello \u2192 French: Bonjour\nEnglish: Goodbye \u2192 French: Au revoir\nEnglish: Thank you \u2192 French: ???\"\n\n### Chain-of-Thought\nAsk model to reason step-by-step:\n\"Solve this problem step by step...\"\n\n### System Prompts\nSet behavior and context:\n\"You are a helpful assistant that speaks formally...\"\n\n## Limitations of LLMs\n\n### Hallucinations\n- Generate plausible but false information\n- Confidently state incorrect facts\n- Make up citations or sources\n\n### Knowledge Cutoff\n- Training data has a fixed date\n- No knowledge of recent events\n- May have outdated information\n\n### Context Length\n- Limited input/output size\n- Cannot process very long documents\n- May lose track in long conversations\n\n### Reasoning Limitations\n- Struggle with complex math\n- Can fail at logical puzzles\n- May not follow multi-step instructions\n\n## Retrieval-Augmented Generation (RAG)\n\nRAG addresses LLM limitations by:\n1.",
+    "doc_id": "large_language_models",
+    "doc_title": "Large Language Models (LLMs)",
+    "chunk_index": 1,
+    "start_char": 324,
+    "end_char": 3875,
+    "metadata": {
+      "source": "C:\\Users\\Sahil\\Desktop\\EndeeAssignment\\examples\\knowledge-assistant\\data\\knowledge_base\\large_language_models.md",
+      "doc_metadata": {
+        "extension": ".md",
+        "loaded_at": "2026-02-04T00:55:16.903323"
+      },
+      "chunk_strategy": "sentence"
+    }
+  },
+  "large_language_models_chunk_2": {
+    "id": "large_language_models_chunk_2",
+    "content": "ration (RAG)\n\nRAG addresses LLM limitations by:\n1. Storing documents in a vector database\n2. Retrieving relevant context for queries\n3. Providing context to the LLM\n4.",
+    "doc_id": "large_language_models",
+    "doc_title": "Large Language Models (LLMs)",
+    "chunk_index": 2,
+    "start_char": 3825,
+    "end_char": 3992,
+    "metadata": {
+      "source": "C:\\Users\\Sahil\\Desktop\\EndeeAssignment\\examples\\knowledge-assistant\\data\\knowledge_base\\large_language_models.md",
+      "doc_metadata": {
+        "extension": ".md",
+        "loaded_at": "2026-02-04T00:55:16.903323"
+      },
+      "chunk_strategy": "sentence"
+    }
+  },
+  "large_language_models_chunk_3": {
+    "id": "large_language_models_chunk_3",
+    "content": "ext for queries\n3. Providing context to the LLM\n4. Generating grounded responses\n\nBenefits:\n- Access to current information\n- Reduced hallucinations\n- Source citations\n- Domain-specific knowledge\n\n## Safety and Alignment\n\n### Challenges\n- Generating harmful content\n- Bias from training data\n- Misuse potential\n- Privacy concerns\n\n### Approaches\n- Constitutional AI\n- RLHF (Reinforcement Learning from Human Feedback)\n- Red teaming\n- Content filtering\n- Usage policies\n\n## Future Directions\n\n- Longer context windows\n- Better reasoning capabilities\n- Multimodal understanding\n- More efficient architectures\n- Improved factuality\n- Agent capabilities",
+    "doc_id": "large_language_models",
+    "doc_title": "Large Language Models (LLMs)",
+    "chunk_index": 3,
+    "start_char": 3942,
+    "end_char": 4591,
+    "metadata": {
+      "source": "C:\\Users\\Sahil\\Desktop\\EndeeAssignment\\examples\\knowledge-assistant\\data\\knowledge_base\\large_language_models.md",
+      "doc_metadata": {
+        "extension": ".md",
+        "loaded_at": "2026-02-04T00:55:16.903323"
+      },
+      "chunk_strategy": "sentence"
+    }
+  },
+  "machine_learning_chunk_0": {
+    "id": "machine_learning_chunk_0",
+    "content": "# Machine Learning Fundamentals\n\nMachine Learning (ML) is a subset of artificial intelligence that enables computers to learn from data and improve their performance without being explicitly programmed for every scenario.\n\n## What is Machine Learning?",
+    "doc_id": "machine_learning",
+    "doc_title": "Machine Learning Fundamentals",
+    "chunk_index": 0,
+    "start_char": 0,
+    "end_char": 252,
+    "metadata": {
+      "source": "C:\\Users\\Sahil\\Desktop\\EndeeAssignment\\examples\\knowledge-assistant\\data\\knowledge_base\\machine_learning.md",
+      "doc_metadata": {
+        "extension": ".md",
+        "loaded_at": "2026-02-04T00:55:16.904268"
+      },
+      "chunk_strategy": "sentence"
+    }
+  },
+  "machine_learning_chunk_1": {
+    "id": "machine_learning_chunk_1",
+    "content": "for every scenario.\n\n## What is Machine Learning? Machine learning is the study of algorithms that:\n- Improve automatically through experience\n- Learn patterns from data\n- Make predictions or decisions without explicit programming\n\nThe key insight is that machines can learn from examples rather than following only pre-defined rules.\n\n## How Machine Learning Works\n\n### The Learning Process\n\n1. **Data Collection**: Gather relevant training data\n2. **Data Preparation**: Clean, normalize, and format data\n3. **Feature Engineering**: Select or create relevant features\n4. **Model Selection**: Choose appropriate algorithm\n5. **Training**: Learn patterns from training data\n6. **Evaluation**: Test on held-out validation data\n7. **Tuning**: Adjust hyperparameters for better performance\n8. **Deployment**: Use model in production\n\n### Key Concepts\n\n- **Features**: Input variables used for prediction\n- **Labels**: Target values in supervised learning\n- **Training Set**: Data used to train the model\n- **Validation Set**: Data used to tune hyperparameters\n- **Test Set**: Data used to evaluate final performance\n- **Overfitting**: Model memorizes training data, fails on new data\n- **Underfitting**: Model is too simple to capture patterns\n\n## Types of Machine Learning\n\n### Supervised Learning\n\nLearning from labeled examples where the correct answer is provided.\n\n**Classification**: Predicting categories\n- Email spam detection (spam vs. not spam)\n- Image classification (cat vs. dog)\n- Disease diagnosis (positive vs. negative)\n\n**Regression**: Predicting continuous values\n- House price prediction\n- Stock price forecasting\n- Temperature prediction\n\n**Common Algorithms**:\n- Linear Regression\n- Logistic Regression\n- Decision Trees\n- Random Forests\n- Support Vector Machines (SVM)\n- Neural Networks\n\n### Unsupervised Learning\n\nFinding patterns in data without labeled examples.\n\n**Clustering**: Grouping similar items\n- Customer segmentation\n- Document grouping\n- Anomaly detection\n\n**Dimensionality Reduction**: Simplifying data\n- Principal Component Analysis (PCA)\n- t-SNE for visualization\n- Autoencoders\n\n**Common Algorithms**:\n- K-Means Clustering\n- Hierarchical Clustering\n- DBSCAN\n- Gaussian Mixture Models\n\n### Reinforcement Learning\n\nLearning through trial and error with rewards.\n\n**Key Components**:\n- Agent: The learner/decision maker\n- Environment: What the agent interacts with\n- State: Current situation\n- Action: What the agent can do\n- Reward: Feedback signal\n\n**Applications**:\n- Game playing (AlphaGo, Atari games)\n- Robotics control\n- Resource management\n- Recommendation systems\n\n## Evaluating Machine Learning Models\n\n### Classification Metrics\n- **Accuracy**: Percentage of correct predictions\n- **Precision**: True positives / (True positives + False positives)\n- **Recall**: True positives / (True positives + False negatives)\n- **F1 Score**: Harmonic mean of precision and recall\n- **AUC-ROC**: Area under the receiver operating curve\n\n### Regression Metrics\n- **Mean Squared Error (MSE)**: Average squared difference\n- **Root Mean Squared Error (RMSE)**: Square root of MSE\n- **Mean Absolute Error (MAE)**: Average absolute difference\n- **R\u00b2 Score**: Proportion of variance explained\n\n## Popular ML Frameworks\n\n- **Scikit-learn**: Classical ML algorithms in Python\n- **TensorFlow**: Google's deep learning framework\n- **PyTorch**: Facebook's deep learning framework\n- **XGBoost**: Gradient boosting library\n- **LightGBM**: Fast gradient boosting\n- **Keras**: High-level neural network API\n\n## Challenges in Machine Learning\n\n1. **Data Quality**: ML is only as good as the data\n2. **Feature Engineering**: Selecting the right inputs\n3. **Overfitting**: Generalizing beyond training data\n4. **Interpretability**: Understanding model decisions\n5. **Computational Cost**: Training can be resource-intensive\n6. **Ethical Concerns**: Bias, fairness, and privacy\n\n## Best Practices\n\n- Start with simple models before complex ones\n- Always have a held-out test set\n- Use cross-validation for robust evaluation\n- Monitor for data drift in production\n- Document data and model decisions\n- Consider ethical implications",
+    "doc_id": "machine_learning",
+    "doc_title": "Machine Learning Fundamentals",
+    "chunk_index": 1,
+    "start_char": 202,
+    "end_char": 4343,
+    "metadata": {
+      "source": "C:\\Users\\Sahil\\Desktop\\EndeeAssignment\\examples\\knowledge-assistant\\data\\knowledge_base\\machine_learning.md",
+      "doc_metadata": {
+        "extension": ".md",
+        "loaded_at": "2026-02-04T00:55:16.904268"
+      },
+      "chunk_strategy": "sentence"
+    }
+  },
+  "prompt_engineering_chunk_0": {
+    "id": "prompt_engineering_chunk_0",
+    "content": "# Prompt Engineering Guide\n\nPrompt engineering is the practice of designing and optimizing inputs to large language models to achieve desired outputs. It's a crucial skill for effectively using AI systems.\n\n## What is Prompt Engineering?",
+    "doc_id": "prompt_engineering",
+    "doc_title": "Prompt Engineering Guide",
+    "chunk_index": 0,
+    "start_char": 0,
+    "end_char": 238,
+    "metadata": {
+      "source": "C:\\Users\\Sahil\\Desktop\\EndeeAssignment\\examples\\knowledge-assistant\\data\\knowledge_base\\prompt_engineering.md",
+      "doc_metadata": {
+        "extension": ".md",
+        "loaded_at": "2026-02-04T00:55:16.905273"
+      },
+      "chunk_strategy": "sentence"
+    }
+  },
+  "prompt_engineering_chunk_1": {
+    "id": "prompt_engineering_chunk_1",
+    "content": "using AI systems.\n\n## What is Prompt Engineering? Prompt engineering involves:\n- Crafting effective instructions for LLMs\n- Structuring inputs for optimal responses\n- Iterating to improve output quality\n- Understanding model capabilities and limitations\n\n## Why Prompt Engineering Matters\n\n- Models follow instructions literally\n- Small changes can dramatically affect output\n- Good prompts save time and tokens\n- Essential for building AI applications\n\n## Basic Prompting Techniques\n\n### Be Specific and Clear\n\n\u274c Bad: \"Write about dogs\"\n\u2705 Good: \"Write a 200-word article about the health benefits of owning a dog, focusing on mental health and physical activity\"\n\n### Provide Context\n\n\u274c Bad: \"Summarize this\"\n\u2705 Good: \"You are a technical writer.",
+    "doc_id": "prompt_engineering",
+    "doc_title": "Prompt Engineering Guide",
+    "chunk_index": 1,
+    "start_char": 188,
+    "end_char": 935,
+    "metadata": {
+      "source": "C:\\Users\\Sahil\\Desktop\\EndeeAssignment\\examples\\knowledge-assistant\\data\\knowledge_base\\prompt_engineering.md",
+      "doc_metadata": {
+        "extension": ".md",
+        "loaded_at": "2026-02-04T00:55:16.905273"
+      },
+      "chunk_strategy": "sentence"
+    }
+  },
+  "prompt_engineering_chunk_2": {
+    "id": "prompt_engineering_chunk_2",
+    "content": "mmarize this\"\n\u2705 Good: \"You are a technical writer. Summarize the following research paper for a non-technical audience, highlighting key findings and practical implications\"\n\n### Specify the Format\n\n\u274c Bad: \"List some ideas\"\n\u2705 Good: \"Provide 5 ideas in a numbered list, with each idea being 1-2 sentences\"\n\n### Set the Tone\n\n\"Respond in a professional, formal tone suitable for a business email\"\n\"Explain this concept as if talking to a 10-year-old\"\n\n## Advanced Prompting Techniques\n\n### Zero-Shot Prompting\n\nAsk directly without examples:\n```\nClassify the sentiment of this review as positive, negative, or neutral:\n\"The product arrived on time and works perfectly.",
+    "doc_id": "prompt_engineering",
+    "doc_title": "Prompt Engineering Guide",
+    "chunk_index": 2,
+    "start_char": 885,
+    "end_char": 1551,
+    "metadata": {
+      "source": "C:\\Users\\Sahil\\Desktop\\EndeeAssignment\\examples\\knowledge-assistant\\data\\knowledge_base\\prompt_engineering.md",
+      "doc_metadata": {
+        "extension": ".md",
+        "loaded_at": "2026-02-04T00:55:16.905273"
+      },
+      "chunk_strategy": "sentence"
+    }
+  },
+  "prompt_engineering_chunk_3": {
+    "id": "prompt_engineering_chunk_3",
+    "content": "\"The product arrived on time and works perfectly. Very satisfied!\"\n```\n\n### Few-Shot Prompting\n\nProvide examples first:\n```\nClassify the sentiment:\n\nReview: \"Terrible quality, broke after one day\" \u2192 Negative\nReview: \"It's okay, nothing special\" \u2192 Neutral\nReview: \"Absolutely love it!",
+    "doc_id": "prompt_engineering",
+    "doc_title": "Prompt Engineering Guide",
+    "chunk_index": 3,
+    "start_char": 1501,
+    "end_char": 1785,
+    "metadata": {
+      "source": "C:\\Users\\Sahil\\Desktop\\EndeeAssignment\\examples\\knowledge-assistant\\data\\knowledge_base\\prompt_engineering.md",
+      "doc_metadata": {
+        "extension": ".md",
+        "loaded_at": "2026-02-04T00:55:16.905273"
+      },
+      "chunk_strategy": "sentence"
+    }
+  },
+  "prompt_engineering_chunk_4": {
+    "id": "prompt_engineering_chunk_4",
+    "content": "ng special\" \u2192 Neutral\nReview: \"Absolutely love it! Best purchase ever!\" \u2192 Positive\nReview: \"The shipping was slow but the product is decent\" \u2192 ???\n```\n\n### Chain-of-Thought (CoT)\n\nAsk the model to reason step-by-step:\n```\nSolve this problem step by step:\n\nA farmer has 15 apples. He gives 3 apples to each of his 4 neighbors. How many apples does he have left? Let's think through this step by step:\n```\n\n### Self-Consistency\n\nGenerate multiple reasoning paths and take the majority answer:\n1.",
+    "doc_id": "prompt_engineering",
+    "doc_title": "Prompt Engineering Guide",
+    "chunk_index": 4,
+    "start_char": 1735,
+    "end_char": 2228,
+    "metadata": {
+      "source": "C:\\Users\\Sahil\\Desktop\\EndeeAssignment\\examples\\knowledge-assistant\\data\\knowledge_base\\prompt_engineering.md",
+      "doc_metadata": {
+        "extension": ".md",
+        "loaded_at": "2026-02-04T00:55:16.905273"
+      },
+      "chunk_strategy": "sentence"
+    }
+  },
+  "prompt_engineering_chunk_5": {
+    "id": "prompt_engineering_chunk_5",
+    "content": "e reasoning paths and take the majority answer:\n1. Ask the same question multiple times\n2. Collect different reasoning chains\n3. Choose the most common final answer\n\n### ReAct (Reasoning + Acting)\n\nCombine reasoning with actions:\n```\nQuestion: What is the population of the capital of France? Thought: I need to find the capital of France first. Action: Search for \"capital of France\"\nObservation: The capital of France is Paris. Thought: Now I need to find the population of Paris.",
+    "doc_id": "prompt_engineering",
+    "doc_title": "Prompt Engineering Guide",
+    "chunk_index": 5,
+    "start_char": 2178,
+    "end_char": 2660,
+    "metadata": {
+      "source": "C:\\Users\\Sahil\\Desktop\\EndeeAssignment\\examples\\knowledge-assistant\\data\\knowledge_base\\prompt_engineering.md",
+      "doc_metadata": {
+        "extension": ".md",
+        "loaded_at": "2026-02-04T00:55:16.905273"
+      },
+      "chunk_strategy": "sentence"
+    }
+  },
+  "prompt_engineering_chunk_6": {
+    "id": "prompt_engineering_chunk_6",
+    "content": "ought: Now I need to find the population of Paris. Action: Search for \"population of Paris\"\nObservation: Paris has a population of about 2.1 million. Answer: The population of Paris, the capital of France, is approximately 2.1 million.\n```\n\n## Prompt Templates for Common Tasks\n\n### Summarization\n```\nSummarize the following text in [X] sentences/words. Focus on the main points and key takeaways. Use clear, concise language.",
+    "doc_id": "prompt_engineering",
+    "doc_title": "Prompt Engineering Guide",
+    "chunk_index": 6,
+    "start_char": 2610,
+    "end_char": 3036,
+    "metadata": {
+      "source": "C:\\Users\\Sahil\\Desktop\\EndeeAssignment\\examples\\knowledge-assistant\\data\\knowledge_base\\prompt_engineering.md",
+      "doc_metadata": {
+        "extension": ".md",
+        "loaded_at": "2026-02-04T00:55:16.905273"
+      },
+      "chunk_strategy": "sentence"
+    }
+  },
+  "prompt_engineering_chunk_7": {
+    "id": "prompt_engineering_chunk_7",
+    "content": "ts and key takeaways. Use clear, concise language. Text: [INPUT]\n\nSummary:\n```\n\n### Question Answering\n```\nAnswer the question based only on the provided context. If the answer is not in the context, say \"I don't have enough information.\"\n\nContext: [CONTEXT]\n\nQuestion: [QUESTION]\n\nAnswer:\n```\n\n### Code Generation\n```\nWrite a [LANGUAGE] function that [DESCRIPTION].",
+    "doc_id": "prompt_engineering",
+    "doc_title": "Prompt Engineering Guide",
+    "chunk_index": 7,
+    "start_char": 2986,
+    "end_char": 3352,
+    "metadata": {
+      "source": "C:\\Users\\Sahil\\Desktop\\EndeeAssignment\\examples\\knowledge-assistant\\data\\knowledge_base\\prompt_engineering.md",
+      "doc_metadata": {
+        "extension": ".md",
+        "loaded_at": "2026-02-04T00:55:16.905273"
+      },
+      "chunk_strategy": "sentence"
+    }
+  },
+  "prompt_engineering_chunk_8": {
+    "id": "prompt_engineering_chunk_8",
+    "content": "``\nWrite a [LANGUAGE] function that [DESCRIPTION]. Requirements:\n- [REQUIREMENT 1]\n- [REQUIREMENT 2]\n\nInclude comments explaining the code.\n```\n\n### Classification\n```\nClassify the following text into one of these categories: [CATEGORIES]\n\nText: [INPUT]\n\nCategory:\n```\n\n## System Prompts\n\nSystem prompts set the overall behavior:\n\n```\nYou are a helpful customer service agent for TechCorp. You are friendly, professional, and knowledgeable about our products.",
+    "doc_id": "prompt_engineering",
+    "doc_title": "Prompt Engineering Guide",
+    "chunk_index": 8,
+    "start_char": 3302,
+    "end_char": 3761,
+    "metadata": {
+      "source": "C:\\Users\\Sahil\\Desktop\\EndeeAssignment\\examples\\knowledge-assistant\\data\\knowledge_base\\prompt_engineering.md",
+      "doc_metadata": {
+        "extension": ".md",
+        "loaded_at": "2026-02-04T00:55:16.905273"
+      },
+      "chunk_strategy": "sentence"
+    }
+  },
+  "prompt_engineering_chunk_9": {
+    "id": "prompt_engineering_chunk_9",
+    "content": "rofessional, and knowledgeable about our products. If you don't know something, offer to connect the customer with a human agent. Never make up information about products or policies.\n```\n\n## RAG-Specific Prompting\n\nFor retrieval-augmented generation:\n\n```\nYou are a helpful assistant that answers questions based on the provided context.",
+    "doc_id": "prompt_engineering",
+    "doc_title": "Prompt Engineering Guide",
+    "chunk_index": 9,
+    "start_char": 3711,
+    "end_char": 4049,
+    "metadata": {
+      "source": "C:\\Users\\Sahil\\Desktop\\EndeeAssignment\\examples\\knowledge-assistant\\data\\knowledge_base\\prompt_engineering.md",
+      "doc_metadata": {
+        "extension": ".md",
+        "loaded_at": "2026-02-04T00:55:16.905273"
+      },
+      "chunk_strategy": "sentence"
+    }
+  },
+  "prompt_engineering_chunk_10": {
+    "id": "prompt_engineering_chunk_10",
+    "content": "t answers questions based on the provided context. Instructions:\n- Answer using ONLY the information from the context\n- If the context doesn't contain the answer, say so\n- Cite your sources when possible\n- Be concise but comprehensive\n\nContext:\n[RETRIEVED_CHUNKS]\n\nQuestion: [USER_QUESTION]\n\nAnswer:\n```\n\n## Common Mistakes to Avoid\n\n1. **Being too vague**: \"Help me with this code\"\n2. **Overloading**: Too many instructions at once\n3. **Assuming knowledge**: Not providing necessary context\n4. **Ignoring format**: Not specifying output structure\n5. **Not iterating**: Giving up after first attempt\n\n## Prompt Optimization Tips\n\n1. **Start simple**, add complexity as needed\n2. **Test with diverse inputs**\n3. **Use delimiters** (```, \"\"\", ###) to separate sections\n4. **Put important instructions at the beginning and end**\n5. **Ask the model to verify** its own outputs\n6. **Use positive instructions** (\"Do X\" vs \"Don't do Y\")\n\n## Evaluating Prompts\n\nConsider:\n- **Accuracy**: Is the output correct?\n- **Relevance**: Does it address the task?\n- **Completeness**: Is anything missing?\n- **Format**: Is the structure right?\n- **Consistency**: Same quality across inputs?\n\n## Tools for Prompt Engineering\n\n- **Prompt playgrounds**: OpenAI, Anthropic, Groq\n- **LangChain**: Prompt templates and chains\n- **Promptfoo**: Prompt testing framework\n- **Weights & Biases**: Experiment tracking",
+    "doc_id": "prompt_engineering",
+    "doc_title": "Prompt Engineering Guide",
+    "chunk_index": 10,
+    "start_char": 3999,
+    "end_char": 5386,
+    "metadata": {
+      "source": "C:\\Users\\Sahil\\Desktop\\EndeeAssignment\\examples\\knowledge-assistant\\data\\knowledge_base\\prompt_engineering.md",
+      "doc_metadata": {
+        "extension": ".md",
+        "loaded_at": "2026-02-04T00:55:16.905273"
+      },
+      "chunk_strategy": "sentence"
+    }
+  },
+  "vector_databases_chunk_0": {
+    "id": "vector_databases_chunk_0",
+    "content": "# Vector Databases and Embeddings\n\nVector databases are specialized database systems designed to store, index, and search high-dimensional vector embeddings. They form the foundation of modern AI applications including semantic search, recommendation systems, and retrieval-augmented generation (RAG).\n\n## Understanding Embeddings\n\n### What are Embeddings?",
+    "doc_id": "vector_databases",
+    "doc_title": "Vector Databases and Embeddings",
+    "chunk_index": 0,
+    "start_char": 0,
+    "end_char": 357,
+    "metadata": {
+      "source": "C:\\Users\\Sahil\\Desktop\\EndeeAssignment\\examples\\knowledge-assistant\\data\\knowledge_base\\vector_databases.md",
+      "doc_metadata": {
+        "extension": ".md",
+        "loaded_at": "2026-02-04T00:55:16.906257"
+      },
+      "chunk_strategy": "sentence"
+    }
+  },
+  "vector_databases_chunk_1": {
+    "id": "vector_databases_chunk_1",
+    "content": "Understanding Embeddings\n\n### What are Embeddings? Embeddings are numerical representations that capture the semantic meaning of data:\n- Text, images, audio \u2192 Fixed-length vectors\n- Similar items have similar vectors\n- Enable mathematical operations on meaning\n\n### How Embeddings Work\n\nMachine learning models transform data into vectors:\n1. Input data (text, image, etc.)\n2. Neural network processes the input\n3. Output: dense vector of floating-point numbers\n4.",
+    "doc_id": "vector_databases",
+    "doc_title": "Vector Databases and Embeddings",
+    "chunk_index": 1,
+    "start_char": 307,
+    "end_char": 771,
+    "metadata": {
+      "source": "C:\\Users\\Sahil\\Desktop\\EndeeAssignment\\examples\\knowledge-assistant\\data\\knowledge_base\\vector_databases.md",
+      "doc_metadata": {
+        "extension": ".md",
+        "loaded_at": "2026-02-04T00:55:16.906257"
+      },
+      "chunk_strategy": "sentence"
+    }
+  },
+  "vector_databases_chunk_2": {
+    "id": "vector_databases_chunk_2",
+    "content": "Output: dense vector of floating-point numbers\n4. Vector captures semantic meaning\n\n### Example\n\"I love pizza\" \u2192 [0.23, -0.45, 0.12, ..., 0.67] (384 or more dimensions)\n\"Pizza is my favorite food\" \u2192 [0.21, -0.43, 0.14, ..., 0.65] (similar vector!)\n\n## Embedding Models\n\n### Text Embeddings\n- **Sentence Transformers**: all-MiniLM-L6-v2, all-mpnet-base-v2\n- **OpenAI**: text-embedding-ada-002, text-embedding-3-large\n- **Cohere**: embed-english-v3.0\n- **Google**: text-embedding-004\n\n### Image Embeddings\n- **CLIP**: Joint text-image embeddings\n- **ResNet**: Image feature extraction\n- **ViT**: Vision Transformer\n\n### Multimodal Embeddings\n- **CLIP**: Text and images\n- **ImageBind**: Multiple modalities\n\n## Vector Similarity\n\n### Distance Metrics\n\n**Cosine Similarity**\n- Measures angle between vectors\n- Range: -1 to 1 (1 = identical direction)\n- Most common for text embeddings\n- Ignores magnitude, focuses on direction\n\n**Euclidean Distance (L2)**\n- Straight-line distance in space\n- Smaller = more similar\n- Good when magnitude matters\n\n**Inner Product (Dot Product)**\n- Fast to compute\n- Works well with normalized vectors\n- Often used interchangeably with cosine\n\n## Vector Databases\n\n### Why Vector Databases?",
+    "doc_id": "vector_databases",
+    "doc_title": "Vector Databases and Embeddings",
+    "chunk_index": 2,
+    "start_char": 721,
+    "end_char": 1940,
+    "metadata": {
+      "source": "C:\\Users\\Sahil\\Desktop\\EndeeAssignment\\examples\\knowledge-assistant\\data\\knowledge_base\\vector_databases.md",
+      "doc_metadata": {
+        "extension": ".md",
+        "loaded_at": "2026-02-04T00:55:16.906257"
+      },
+      "chunk_strategy": "sentence"
+    }
+  },
+  "vector_databases_chunk_3": {
+    "id": "vector_databases_chunk_3",
+    "content": "ne\n\n## Vector Databases\n\n### Why Vector Databases? Traditional databases:\n- Exact matching (WHERE name = 'John')\n- Cannot efficiently search by similarity\n- Not designed for high-dimensional data\n\nVector databases:\n- Similarity search (find similar vectors)\n- Efficient indexing for high dimensions\n- Scale to billions of vectors\n\n### Key Features\n\n1. **Vector Storage**: Efficient storage of high-dimensional vectors\n2. **Indexing**: Specialized structures for fast search\n3. **Similarity Search**: Find nearest neighbors\n4. **Filtering**: Combine with metadata filters\n5. **Scalability**: Handle billions of vectors\n\n## Indexing Algorithms\n\n### HNSW (Hierarchical Navigable Small World)\n- Graph-based approach\n- Very fast search\n- High accuracy\n- Good for dynamic data\n- Used by Endee, Pinecone, Weaviate\n\n### IVF (Inverted File Index)\n- Clustering-based\n- Divides space into regions\n- Searches only relevant clusters\n- Good for large static datasets\n\n### Product Quantization (PQ)\n- Compresses vectors\n- Trades accuracy for memory\n- Enables billion-scale search\n\n### Flat Index\n- Exact brute-force search\n- Perfect accuracy\n- Slow for large datasets\n- Used for small datasets or evaluation\n\n## Popular Vector Databases\n\n### Open Source\n- **Endee**: High-performance, HNSW-based\n- **Milvus**: Feature-rich, scalable\n- **Weaviate**: GraphQL API, hybrid search\n- **Qdrant**: Rust-based, efficient\n- **Chroma**: Simple, developer-friendly\n\n### Managed Services\n- **Pinecone**: Fully managed, scalable\n- **Weaviate Cloud**: Managed Weaviate\n- **Zilliz Cloud**: Managed Milvus\n\n### Database Extensions\n- **pgvector**: PostgreSQL extension\n- **Elasticsearch**: Vector search capabilities\n- **MongoDB Atlas**: Vector search\n\n## Endee Vector Database\n\nEndee is a high-performance open-source vector database featuring:\n\n### Core Features\n- HNSW-based indexing for fast search\n- Multiple quantization levels (FLOAT32, INT8, Binary)\n- REST API for easy integration\n- Docker deployment\n\n### Supported Operations\n- Create/delete indexes\n- Insert vectors (single or batch)\n- Search by vector similarity\n- Filter by metadata\n- Backup and restore\n\n### Configuration Options\n- **Dimension**: Vector size (384, 768, 1536, etc.)\n- **Space Type**: cosine, l2, ip\n- **M**: HNSW connections per layer\n- **ef_construction**: Build-time search width\n\n## Building Applications with Vector Databases\n\n### Semantic Search\n1.",
+    "doc_id": "vector_databases",
+    "doc_title": "Vector Databases and Embeddings",
+    "chunk_index": 3,
+    "start_char": 1890,
+    "end_char": 4290,
+    "metadata": {
+      "source": "C:\\Users\\Sahil\\Desktop\\EndeeAssignment\\examples\\knowledge-assistant\\data\\knowledge_base\\vector_databases.md",
+      "doc_metadata": {
+        "extension": ".md",
+        "loaded_at": "2026-02-04T00:55:16.906257"
+      },
+      "chunk_strategy": "sentence"
+    }
+  },
+  "vector_databases_chunk_4": {
+    "id": "vector_databases_chunk_4",
+    "content": "ions with Vector Databases\n\n### Semantic Search\n1. Embed documents into vectors\n2. Store in vector database\n3. Embed user query\n4. Search for similar vectors\n5. Return matching documents\n\n### Recommendation Systems\n1. Embed items (products, movies, etc.)\n2. Embed user preferences\n3. Find similar items\n4. Recommend top matches\n\n### RAG (Retrieval-Augmented Generation)\n1. Chunk documents\n2. Embed and store chunks\n3. Embed user question\n4. Retrieve relevant chunks\n5. Send to LLM with context\n6.",
+    "doc_id": "vector_databases",
+    "doc_title": "Vector Databases and Embeddings",
+    "chunk_index": 4,
+    "start_char": 4240,
+    "end_char": 4736,
+    "metadata": {
+      "source": "C:\\Users\\Sahil\\Desktop\\EndeeAssignment\\examples\\knowledge-assistant\\data\\knowledge_base\\vector_databases.md",
+      "doc_metadata": {
+        "extension": ".md",
+        "loaded_at": "2026-02-04T00:55:16.906257"
+      },
+      "chunk_strategy": "sentence"
+    }
+  },
+  "vector_databases_chunk_5": {
+    "id": "vector_databases_chunk_5",
+    "content": "eve relevant chunks\n5. Send to LLM with context\n6. Generate grounded answer\n\n### Anomaly Detection\n1. Embed normal examples\n2. For new data, check similarity\n3.",
+    "doc_id": "vector_databases",
+    "doc_title": "Vector Databases and Embeddings",
+    "chunk_index": 5,
+    "start_char": 4686,
+    "end_char": 4846,
+    "metadata": {
+      "source": "C:\\Users\\Sahil\\Desktop\\EndeeAssignment\\examples\\knowledge-assistant\\data\\knowledge_base\\vector_databases.md",
+      "doc_metadata": {
+        "extension": ".md",
+        "loaded_at": "2026-02-04T00:55:16.906257"
+      },
+      "chunk_strategy": "sentence"
+    }
+  },
+  "vector_databases_chunk_6": {
+    "id": "vector_databases_chunk_6",
+    "content": "rmal examples\n2. For new data, check similarity\n3. Low similarity = potential anomaly\n\n## Best Practices\n\n1. **Choose the right embedding model** for your use case\n2. **Normalize vectors** for cosine similarity\n3. **Chunk appropriately** for documents\n4. **Use metadata filtering** to narrow search\n5. **Monitor recall** and latency tradeoffs\n6. **Update indexes** as data changes\n7. **Backup regularly** for persistence",
+    "doc_id": "vector_databases",
+    "doc_title": "Vector Databases and Embeddings",
+    "chunk_index": 6,
+    "start_char": 4796,
+    "end_char": 5216,
+    "metadata": {
+      "source": "C:\\Users\\Sahil\\Desktop\\EndeeAssignment\\examples\\knowledge-assistant\\data\\knowledge_base\\vector_databases.md",
+      "doc_metadata": {
+        "extension": ".md",
+        "loaded_at": "2026-02-04T00:55:16.906257"
+      },
+      "chunk_strategy": "sentence"
+    }
+  }
+}
