@@ -1,0 +1,23 @@
+version: "3.8"
+
+services:
+  endee:
+    image: endeeio/endee-server:latest
+    container_name: endee-examples
+    ports:
+      - "8080:8080"
+    environment:
+      NDD_NUM_THREADS: 0
+      NDD_AUTH_TOKEN: ""  # Leave empty for open mode
+    volumes:
+      - endee-data:/data
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080/api/v1/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+
+volumes:
+  endee-data:
